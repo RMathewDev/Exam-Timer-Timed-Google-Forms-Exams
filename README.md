@@ -13,7 +13,7 @@ Create structured, time-limited exams with a countdown timer and controlled stud
 
 **A Google Forms add-on for teachers, tutors, and educational institutions.**
 
-[Privacy Policy](docs/privacy-policy.md) · [Terms of Service](docs/terms-of-service.md) · [Support](docs/support-policy.md)
+[Privacy Policy](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/privacy-policy.md) · [Terms of Service](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/terms-of-service.md) · [Support](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/support-policy.md)
 
 </div>
 
@@ -90,18 +90,18 @@ Paid subscriptions, payment processing, prices, and plan entitlements are not ac
 
 ## Documentation and policies
 
-Read the official Exam Timer documentation:
+The policy documents are currently being reviewed on the `legal-docs-draft` branch. They are drafts and are not yet part of the main branch.
 
 | Document | Description |
 |---|---|
-| [Documentation home](docs/index.md) | Overview of legal and support documents |
-| [Privacy Policy](docs/privacy-policy.md) | Information processed and how it is handled |
-| [Terms of Service](docs/terms-of-service.md) | Rules and responsibilities for using Exam Timer |
-| [Subscription & Billing Policy](docs/subscription-and-billing-policy.md) | Planned plans, usage limits, and billing arrangements |
-| [Cancellation & Refund Policy](docs/cancellation-and-refund-policy.md) | Intended cancellation and refund conditions for future paid plans |
-| [Support Policy](docs/support-policy.md) | Support channel and assistance scope |
+| [Documentation home](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/index.md) | Overview of legal and support documents |
+| [Privacy Policy](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/privacy-policy.md) | Information processed and how it is handled |
+| [Terms of Service](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/terms-of-service.md) | Rules and responsibilities for using Exam Timer |
+| [Subscription & Billing Policy](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/subscription-and-billing-policy.md) | Planned plans, usage limits, and billing arrangements |
+| [Cancellation & Refund Policy](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/cancellation-and-refund-policy.md) | Intended cancellation and refund conditions for future paid plans |
+| [Support Policy](https://github.com/RMathewDev/Exam-Timer-Timed-Google-Forms-Exams/blob/legal-docs-draft/docs/support-policy.md) | Support channel and assistance scope |
 
-> **Note:** Some policy pages describe planned paid services. They should be treated as drafts until the relevant features and payment arrangements are implemented and officially launched.
+> **Draft notice:** These policy pages describe current practices and/or planned services. They are not final operational policies until reviewed, approved, and published.
 
 ## Support and feedback
 
