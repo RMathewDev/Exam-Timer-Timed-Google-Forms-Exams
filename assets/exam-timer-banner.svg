@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0647ad"/><stop offset="1" stop-color="#002d7d"/></linearGradient><linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08c7c9"/><stop offset="1" stop-color="#05e0cb"/></linearGradient></defs>
+<rect width="1600" height="700" fill="url(#bg)"/><circle cx="1400" cy="170" r="360" fill="#0c65d8" opacity=".32"/><path d="M0 650 Q360 585 720 660 T1600 600V700H0Z" fill="url(#teal)"/>
+<text x="75" y="250" fill="#fff" font-family="Arial,sans-serif" font-size="126" font-weight="700">Exam <tspan fill="#08d9d0">Timer</tspan></text>
+<text x="82" y="345" fill="#fff" font-family="Arial,sans-serif" font-size="53">Timed Google Forms Exams</text>
+<rect x="82" y="390" width="190" height="12" rx="6" fill="#08d9d0"/>
+<g fill="#fff" font-family="Arial,sans-serif" font-size="36"><text x="90" y="520">◷  Set Duration</text><text x="430" y="520">♟  Manage Access</text><text x="825" y="520">✓  Auto Submission</text></g>
+<g transform="translate(1120 90)"><circle cx="190" cy="220" r="145" fill="none" stroke="#fff" stroke-width="28"/><path d="M164 45h52M190 45V10M190 220l105-105" fill="none" stroke="#fff" stroke-width="25" stroke-linecap="round"/><path d="M190 220l105-105" stroke="#08d9d0" stroke-width="24" stroke-linecap="round"/><circle cx="190" cy="220" r="20" fill="#08d9d0"/><rect x="205" y="260" width="205" height="245" rx="25" fill="#fff"/><g fill="#6259e8"><circle cx="250" cy="325" r="16"/><rect x="285" y="313" width="92" height="22" rx="11"/><circle cx="250" cy="390" r="16"/><rect x="285" y="378" width="92" height="22" rx="11"/></g><circle cx="385" cy="475" r="66" fill="#08cfc3"/><path d="m353 475 23 23 43-53" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
