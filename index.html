@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101a35">
+  <meta name="theme-color" content="#0647ad">
+  <link rel="icon" type="image/svg+xml" href="assets/exam-timer-icon.svg">
   <meta name="description" content="Exam Timer helps teachers run time-limited examinations using Google Forms, with a countdown, scheduled access options, and student submissions.">
   <title>Exam Timer — Timed examinations, powered by Google Forms</title>
   <style>
@@ -11,10 +12,10 @@
       color-scheme: light;
       --ink: #14213d;
       --muted: #65718a;
-      --navy: #101a35;
-      --blue: #4169e1;
-      --cyan: #76e4d2;
-      --paper: #f6f8fc;
+      --navy: #0647ad;
+      --blue: #0754c8;
+      --cyan: #08d9d0;
+      --paper: #f1f6ff;
       --line: #e5eaf3;
       --white: #fff;
       --radius: 22px;
@@ -33,7 +34,7 @@
     .links a { text-decoration: none; }
     .links a:hover { color: var(--cyan); }
     .nav-cta { border: 1px solid rgba(255,255,255,.28); padding: 8px 14px; border-radius: 999px; }
-    .hero { color: white; background: radial-gradient(circle at 82% 18%, rgba(65,105,225,.42), transparent 32%), linear-gradient(135deg, #101a35 0%, #182b54 62%, #203c70 100%); overflow: hidden; }
+    .hero { color: white; background: linear-gradient(135deg, #0647ad 0%, #00317f 100%); overflow: hidden; }
     .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 54px; align-items: center; padding: 92px 0 100px; }
     .eyebrow { color: var(--cyan); text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 800; }
     h1 { font-size: clamp(2.7rem, 6vw, 4.7rem); line-height: 1.06; letter-spacing: -.055em; margin: 18px 0 22px; max-width: 720px; }
@@ -104,7 +105,7 @@
 <body>
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Exam Timer home"><span class="mark">ET</span><span>Exam Timer</span></a>
+      <a class="brand" href="#home" aria-label="Exam Timer home"><img src="assets/exam-timer-icon.svg" alt="" width="38" height="38" style="border-radius:10px"><span>Exam Timer</span></a>
       <nav class="links" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#how-it-works">How it works</a>
@@ -115,23 +116,9 @@
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow">A smarter timed-exam workflow</div>
-          <h1>Make every examination time-aware.</h1>
-          <p>Bring a clear countdown and controlled access to the Google Forms exams teachers already use. Set the duration, share an exam link, and let students focus on answering.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#how-it-works">Explore the workflow <span aria-hidden="true">&nbsp;→</span></a>
-            <a class="btn btn-ghost" href="#documentation">View documentation</a>
-          </div>
-        </div>
-        <div class="timer-card" aria-label="Illustrative examination countdown">
-          <div class="timer-head"><span>EXAM IN PROGRESS</span><span class="live">● ACTIVE</span></div>
-          <div class="clock">42:18</div>
-          <div class="progress"><span></span></div>
-          <div class="timer-foot"><span>Time remaining</span><span>Illustrative preview</span></div>
-        </div>
+    <section class="hero" id="home" style="background:#0647ad;padding:0">
+      <div class="wrap" style="width:100%;max-width:none">
+        <img src="assets/exam-timer-banner.svg" alt="Exam Timer — Timed Google Forms Exams. Set Duration, Manage Access, Auto Submission." style="display:block;width:100%;height:auto">
       </div>
     </section>
 
